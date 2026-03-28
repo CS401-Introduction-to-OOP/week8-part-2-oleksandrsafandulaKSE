@@ -10,12 +10,13 @@ public class ResourceManager<T> where T : Resource
     }
     public void OpenAll()
     {
-        _resources.ForEach(x => x.Open()); // на різних потоках відкриає кожен елемент
+        _resources.ForEach(x => x.Open());
         Console.WriteLine("Opened all resources");
     }
     public void CloseAll()
     {
-        _resources.ForEach(x => x.Close()); 
+        _resources.ForEach(x => x.Close());        
+        
         Console.WriteLine("Closed all resources");
     }
     
