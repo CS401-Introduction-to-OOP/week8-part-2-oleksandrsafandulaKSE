@@ -1,6 +1,6 @@
 namespace Week8;
 
-public class NetworkResource : ResourceBase, IDisposable
+public class NetworkResource : Resource, IDisposable
 {
     public NetworkResource(string name) : base(name)
     {

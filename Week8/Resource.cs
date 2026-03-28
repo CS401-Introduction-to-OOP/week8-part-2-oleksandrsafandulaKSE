@@ -1,12 +1,12 @@
 namespace Week8;
 
-public abstract class ResourceBase
+public abstract class Resource
 {
     
     public string Name { get; set; }
     public bool IsOpen { get; set; }
 
-    protected ResourceBase(string name)
+    protected Resource(string name)
     {
         Name = name;
         IsOpen = false;

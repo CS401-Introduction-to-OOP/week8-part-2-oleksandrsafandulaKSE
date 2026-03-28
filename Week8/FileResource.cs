@@ -1,7 +1,7 @@
 namespace Week8;
 
 
-public class FileResource : ResourceBase, IDisposable
+public class FileResource : Resource, IDisposable
 {
     public FileResource(string name) : base(name)
     {
